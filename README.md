@@ -25,13 +25,13 @@
 
 | | Algorithm | Inspired by | Problem solved | Result |
 |:-:|---|---|---|---|
-| 🧬 | [**Genetic Algorithm**](Genetic_Algorithm) | Natural selection | Minimise Rastrigin's function | f = 0.000002 |
-| 🐦 | [**Particle Swarm Optimization**](Particle_Swarm_Optimization) | Bird flocking | Minimise Rastrigin's function | f ≈ 0 |
-| 🐜 | [**Ant Colony Optimization**](Ant_Colony_Optimization_TSP) | Ant foraging trails | Travelling Salesman (10 cities) | Route = 33.06 |
-| 🥚 | [**Cuckoo Search**](Cuckoo_Search) | Cuckoo brood parasitism | Minimise Sphere function (5-D) | f = 1.6 × 10⁻⁸ |
-| 🐺 | [**Grey Wolf Optimizer**](Grey_Wolf_Optimizer) | Wolf pack hunting | Power economic dispatch (850 MW) | 8194.36 $/hr |
-| 🔬 | [**Parallel Cellular Algorithm**](Parallel_Cellular_Algorithm) | Biological cells | Minimise x² + y² on a 10×10 grid | f ≈ 1.4 × 10⁻⁴¹ |
-| 🧪 | [**Gene Expression Algorithm**](Gene_Expression_Algorithm) | DNA → protein expression | Minimise x² + y² with binary genes | f = 4.7 × 10⁻⁸ |
+| 🧬 | [**Genetic Algorithm**](genetic-algorithm) | Natural selection | Minimise Rastrigin's function | f = 0.000002 |
+| 🐦 | [**Particle Swarm Optimization**](particle-swarm-optimization) | Bird flocking | Minimise Rastrigin's function | f ≈ 0 |
+| 🐜 | [**Ant Colony Optimization**](ant-colony-optimization-tsp) | Ant foraging trails | Travelling Salesman (10 cities) | Route = 33.06 |
+| 🥚 | [**Cuckoo Search**](cuckoo-search) | Cuckoo brood parasitism | Minimise Sphere function (5-D) | f = 1.6 × 10⁻⁸ |
+| 🐺 | [**Grey Wolf Optimizer**](grey-wolf-optimizer) | Wolf pack hunting | Power economic dispatch (850 MW) | 8194.36 $/hr |
+| 🔬 | [**Parallel Cellular Algorithm**](parallel-cellular-algorithm) | Biological cells | Minimise x² + y² on a 10×10 grid | f ≈ 1.4 × 10⁻⁴¹ |
+| 🧪 | [**Gene Expression Algorithm**](gene-expression-algorithm) | DNA → protein expression | Minimise x² + y² with binary genes | f = 4.7 × 10⁻⁸ |
 
 ---
 
@@ -129,15 +129,15 @@ Each chromosome is a sequence of **binary genes** (16 per variable). **Gene expr
 
 ```
 bio-inspired-system/
-├── Genetic_Algorithm/
-│   ├── genetic_algorithm.py
+├── genetic-algorithm/
+│   ├── genetic-algorithm.py
 │   └── output/            → output.txt, convergence.png
-├── Particle_Swarm_Optimization/
-├── Ant_Colony_Optimization_TSP/
-├── Cuckoo_Search/
-├── Grey_Wolf_Optimizer/
-├── Parallel_Cellular_Algorithm/
-├── Gene_Expression_Algorithm/
+├── particle-swarm-optimization/
+├── ant-colony-optimization-tsp/
+├── cuckoo-search/
+├── grey-wolf-optimizer/
+├── parallel-cellular-algorithm/
+├── gene-expression-algorithm/
 ├── record.pdf          → complete lab record
 ├── requirements.txt
 └── README.md
@@ -158,7 +158,7 @@ cd bio-inspired-system
 pip install -r requirements.txt
 
 # Run any experiment
-python3 Grey_Wolf_Optimizer/grey_wolf.py
+python3 grey-wolf-optimizer/grey-wolf.py
 ```
 
 > 💡 Every program uses a fixed random seed, so it prints the same result each time you run it.
