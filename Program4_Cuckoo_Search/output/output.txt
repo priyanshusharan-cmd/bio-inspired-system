@@ -1,0 +1,15 @@
+Iteration   1 | Best f(x) = 28.88515383
+Iteration  20 | Best f(x) = 2.41746564
+Iteration  40 | Best f(x) = 0.17736318
+Iteration  60 | Best f(x) = 0.01708847
+Iteration  80 | Best f(x) = 0.00538829
+Iteration 100 | Best f(x) = 0.00024952
+Iteration 120 | Best f(x) = 0.00005193
+Iteration 140 | Best f(x) = 0.00001279
+Iteration 160 | Best f(x) = 0.00000049
+Iteration 180 | Best f(x) = 0.00000014
+Iteration 200 | Best f(x) = 0.00000002
+
+Best Nest (Solution) Found:
+x = -0.000043, 0.000081, -0.000065, 0.000020, 0.000052
+Minimum Function Value = 0.0000000156

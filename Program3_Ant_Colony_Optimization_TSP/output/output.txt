@@ -1,0 +1,14 @@
+Iteration   1 | Best Route Length = 36.4843
+Iteration  10 | Best Route Length = 33.0635
+Iteration  20 | Best Route Length = 33.0635
+Iteration  30 | Best Route Length = 33.0635
+Iteration  40 | Best Route Length = 33.0635
+Iteration  50 | Best Route Length = 33.0635
+Iteration  60 | Best Route Length = 33.0635
+Iteration  70 | Best Route Length = 33.0635
+Iteration  80 | Best Route Length = 33.0635
+Iteration  90 | Best Route Length = 33.0635
+Iteration 100 | Best Route Length = 33.0635
+
+Best Route Found: 9 -> 2 -> 4 -> 8 -> 3 -> 6 -> 7 -> 1 -> 5 -> 0 -> 9
+Shortest Distance = 33.0635

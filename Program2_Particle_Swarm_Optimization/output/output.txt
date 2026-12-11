@@ -1,0 +1,16 @@
+Iteration   1 | Global Best f(x) = 2.918960
+Iteration  10 | Global Best f(x) = 1.447296
+Iteration  20 | Global Best f(x) = 0.304673
+Iteration  30 | Global Best f(x) = 0.024679
+Iteration  40 | Global Best f(x) = 0.001090
+Iteration  50 | Global Best f(x) = 0.000003
+Iteration  60 | Global Best f(x) = 0.000003
+Iteration  70 | Global Best f(x) = 0.000000
+Iteration  80 | Global Best f(x) = 0.000000
+Iteration  90 | Global Best f(x) = 0.000000
+Iteration 100 | Global Best f(x) = 0.000000
+
+Optimal Solution:
+x = 0.000000
+y = 0.000001
+Minimum Function Value = 0.000000

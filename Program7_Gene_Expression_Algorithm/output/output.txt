@@ -1,0 +1,16 @@
+Generation   1 | Best f(x) = 3.27916211
+Generation  10 | Best f(x) = 0.00322438
+Generation  20 | Best f(x) = 0.00016303
+Generation  30 | Best f(x) = 0.00000731
+Generation  40 | Best f(x) = 0.00000005
+Generation  50 | Best f(x) = 0.00000005
+Generation  60 | Best f(x) = 0.00000005
+Generation  70 | Best f(x) = 0.00000005
+Generation  80 | Best f(x) = 0.00000005
+Generation  90 | Best f(x) = 0.00000005
+Generation 100 | Best f(x) = 0.00000005
+
+Best Chromosome (genes):
+10000000000000000111111111111111
+Expressed Solution: x = 0.000153, y = -0.000153
+Minimum Function Value = 0.0000000466

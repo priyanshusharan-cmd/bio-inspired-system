@@ -1,0 +1,15 @@
+Iteration   1 | Best f(x) = 1.5832e-01
+Iteration  10 | Best f(x) = 6.4203e-06
+Iteration  20 | Best f(x) = 4.9243e-10
+Iteration  30 | Best f(x) = 1.6897e-13
+Iteration  40 | Best f(x) = 8.9146e-18
+Iteration  50 | Best f(x) = 1.8268e-22
+Iteration  60 | Best f(x) = 9.4491e-27
+Iteration  70 | Best f(x) = 7.3103e-31
+Iteration  80 | Best f(x) = 3.3848e-34
+Iteration  90 | Best f(x) = 9.8251e-39
+Iteration 100 | Best f(x) = 1.4233e-41
+
+Best Cell Position = (1, 2)
+x = -3.4205e-22, y = -3.7571e-21
+Minimum Function Value = 1.4233e-41

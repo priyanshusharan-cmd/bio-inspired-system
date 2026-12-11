@@ -1,0 +1,16 @@
+Generation   1 | Best f(x) = 5.468545
+Generation  10 | Best f(x) = 0.001869
+Generation  20 | Best f(x) = 0.000060
+Generation  30 | Best f(x) = 0.000030
+Generation  40 | Best f(x) = 0.000022
+Generation  50 | Best f(x) = 0.000009
+Generation  60 | Best f(x) = 0.000005
+Generation  70 | Best f(x) = 0.000005
+Generation  80 | Best f(x) = 0.000005
+Generation  90 | Best f(x) = 0.000002
+Generation 100 | Best f(x) = 0.000002
+
+Optimal Solution Found:
+x = 0.000080
+y = 0.000051
+Minimum value of Rastrigin function = 0.000002

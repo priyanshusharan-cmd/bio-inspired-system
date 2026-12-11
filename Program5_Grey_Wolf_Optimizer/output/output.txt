@@ -1,0 +1,18 @@
+Iteration   1 | Best Cost = 8206.0641 $/hr
+Iteration  20 | Best Cost = 8194.8933 $/hr
+Iteration  40 | Best Cost = 8194.8933 $/hr
+Iteration  60 | Best Cost = 8194.4420 $/hr
+Iteration  80 | Best Cost = 8194.4420 $/hr
+Iteration 100 | Best Cost = 8194.4420 $/hr
+Iteration 120 | Best Cost = 8194.3742 $/hr
+Iteration 140 | Best Cost = 8194.3742 $/hr
+Iteration 160 | Best Cost = 8194.3655 $/hr
+Iteration 180 | Best Cost = 8194.3655 $/hr
+Iteration 200 | Best Cost = 8194.3562 $/hr
+
+Optimal Generator Schedule:
+Generator 1: P1 = 393.2805 MW
+Generator 2: P2 = 334.5382 MW
+Generator 3: P3 = 122.1813 MW
+Total Generation = 850.0000 MW (Demand = 850.0 MW)
+Minimum Fuel Cost = 8194.3562 $/hr
