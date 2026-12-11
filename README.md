@@ -35,45 +35,6 @@
 
 ---
 
-## 🔍 Highlights
-
-<table>
-<tr>
-<td width="50%" align="center">
-
-**🐜 Ant Colony Optimization: best TSP route**
-
-<img src="Ant_Colony_Optimization_TSP/output/best_route.png" width="100%">
-
-</td>
-<td width="50%" align="center">
-
-**🐺 Grey Wolf Optimizer: optimal generator output**
-
-<img src="Grey_Wolf_Optimizer/output/generator_output.png" width="100%">
-
-</td>
-</tr>
-<tr>
-<td width="50%" align="center">
-
-**🧬 Genetic Algorithm: convergence**
-
-<img src="Genetic_Algorithm/output/convergence.png" width="100%">
-
-</td>
-<td width="50%" align="center">
-
-**🥚 Cuckoo Search: convergence**
-
-<img src="Cuckoo_Search/output/convergence.png" width="100%">
-
-</td>
-</tr>
-</table>
-
----
-
 ## 🧠 How each algorithm works
 
 <details>
