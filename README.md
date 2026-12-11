@@ -17,6 +17,10 @@
 
 ---
 
+📄 **[View the complete Lab Record (PDF)](record.pdf)**
+
+---
+
 ## 📚 Experiments
 
 | | Algorithm | Inspired by | Problem solved | Result |
@@ -173,6 +177,7 @@ bio-inspired-system/
 ├── Grey_Wolf_Optimizer/
 ├── Parallel_Cellular_Algorithm/
 ├── Gene_Expression_Algorithm/
+├── record.pdf          → complete lab record
 ├── requirements.txt
 └── README.md
 ```
